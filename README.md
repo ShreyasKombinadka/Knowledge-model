@@ -73,11 +73,11 @@ Since each step doubles, the growth becomes very fast even for small `t`.
 Below is a sample plot showing how `U(t)`, `N(t)`, and `|K(t)|` grow,   
 1. `10 steps:`
 
-    ![Failed to load the image!](doc/plot(n_10).png "Loading...")
+    ![Failed to load the image!](doc/plot(n_10).png "t = 10")
 
 2. `100 steps:`
 
-    ![Failed to load the image!](doc/plot(n_100).png "Loading...")   
+    ![Failed to load the image!](doc/plot(n_100).png "t = 100")   
 
 ---
 
